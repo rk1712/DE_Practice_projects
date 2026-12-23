@@ -1,5 +1,7 @@
 # DE_Practice_projects
 
+This a demo Project of me practicing batch and streaming of pipelines in databricks free edition account.
+
 #Dashborad analytics from gold layer data:
 <img width="1717" height="555" alt="image" src="https://github.com/user-attachments/assets/67782a6a-636a-4698-8af9-9cb1b1a22c5a" />
 
